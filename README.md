@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-F5A524?style=flat-square" alt="MIT licence"></a>
+  <a href="COMMERCIAL.md"><img src="https://img.shields.io/badge/free-for%20personal%20use-F5A524?style=flat-square" alt="Free for personal use"></a>
   <img src="https://img.shields.io/badge/agents-14-0B1A2E?style=flat-square" alt="14 agents">
   <img src="https://img.shields.io/badge/works%20in-Claude%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20any%20agent-0B1A2E?style=flat-square" alt="Works in Claude, Claude Code, Cursor, any agent">
   <img src="https://img.shields.io/badge/any%20job-any%20country-F5A524?style=flat-square" alt="Any job, any country">
@@ -149,16 +149,21 @@ We searched GitHub for every open-source project doing part of this, ranked them
 Landed a role, a client or a breakthrough post with this kit? Add a line to [`RESULTS.md`](RESULTS.md) with a pull request. Real results help the next person.
 
 ## Credits and licence
-Inspired by open-source work credited in [`CREDITS.md`](CREDITS.md). MIT licence: use it, fork it, improve it, and share what worked.
+Inspired by open-source work credited in [`CREDITS.md`](CREDITS.md) (ideas, not code).
+
+**Free for personal use.** Run your own career with it: your brand, your job search, your own freelance work. Change it for yourself and share improvements. **Selling it, offering it as a paid service, building it into a product or using it inside a company needs a commercial licence** from Nakul Dubey. Plain-words guide: [`COMMERCIAL.md`](COMMERCIAL.md). Licence: [PolyForm Noncommercial 1.0.0](LICENSE). Copyright © 2026 Nakul Dubey.
+
+**Contributing:** pull requests are welcome under the [contributor agreement](CLA.md). Every pull request runs an automatic guardrail check, and only the maintainer merges.
 
 ---
 
 ## Built by Nakul Dubey
 
-I'm an AI Product Manager. I build agentic AI systems for high-volume human work, and this kit started as the system I run on my own career every day. I open-sourced it because the people who most need a career team are the ones who can't afford one.
+I'm an AI Product Manager. I build agentic AI systems for high-volume human work, and this kit started as the system I run on my own career every day. I made it free for personal use because the people who most need a career team are the ones who can't afford one.
 
 - **Follow the build on LinkedIn:** [linkedin.com/in/nakuldubey](https://www.linkedin.com/in/nakuldubey) (I post what works, what breaks and what I change)
 - **GitHub:** [@nakuldubey0601](https://github.com/nakuldubey0601) · star ⭐ this repo to get updates
+- **Want to use it commercially?** Message me on LinkedIn ([details](COMMERCIAL.md)).
 - **Used it?** Tag me on LinkedIn with your result, or open an issue. I read every one.
 
 If this saved you a week of work, a ⭐ is the fastest way to help the next person find it.
