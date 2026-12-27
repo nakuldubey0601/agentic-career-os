@@ -1,0 +1,1 @@
+Read and follow `AGENTS.md` before doing anything in this repo. `shared/guardrails.md` overrides every skill; `my/rules.md` and `my/decisions.md` override the guardrails' defaults where they are stricter or more specific.
