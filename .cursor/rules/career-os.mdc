@@ -1,0 +1,6 @@
+---
+description: Agentic Career OS operating rules
+alwaysApply: true
+---
+
+Before any task in this repo, read and follow `AGENTS.md`. `shared/guardrails.md` overrides every skill. `my/rules.md` and `my/decisions.md` hold the user's own rules. If `my/` doesn't exist, run `skills/00-setup-interviewer/SKILL.md` first.
