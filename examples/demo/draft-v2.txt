@@ -1,0 +1,3 @@
+A billing chatbot I launched resolved 38% of chats without an agent in its first quarter, across about 120,000 conversations.
+
+The trick wasn't the model. We scoped 6 intents and tested with real transcripts first.
