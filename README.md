@@ -42,6 +42,11 @@ Hand those three jobs to a team of agents that **only uses the truth about you**
 
 <p align="center"><img src="assets/how-it-works.png" alt="How it works: setup interview, connect accounts, choose control, profiles upgraded, then the brand, jobs and clients engines run under a chief of staff." width="100%"></p>
 
+## 🎬 See it work
+<p align="center"><img src="assets/setup-demo.gif" alt="Demo: the setup interview captures a fictional user's real proof, then the number check fails a draft that inflates it and passes the true one" width="85%"></p>
+
+The setup interview asks one question at a time and pushes for numbers someone could confirm. Then the guardrail script fails any draft whose numbers aren't in your own files. The terminal output in the demo is real. Run it yourself in 30 seconds: [`examples/demo/`](examples/demo/README.md).
+
 ## What it does for you
 
 | Engine | What you get | Agents |
